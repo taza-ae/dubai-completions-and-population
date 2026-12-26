@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this study and acknowledge the providers listed in NOTICE.md."
+type: software
+title: "How many project units did Dubai finish per 1,000 residents added?"
+abstract: "Dubai’s 2025 total of 31,911 units and villas in projects marked finished was 33% above 2024. Relative to the net population increase, that was 96 units per 1,000 added residents, the second-lowest ratio in 2019–2025. Declared project counts include some non-residential units. Completion differs from occupancy. Net resident growth includes people in collective accommodation and can reflect statistical revisions. This ratio cannot measure a housing shortage. Code is MIT. Data reuse terms are described in NOTICE.md."
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+version: "1.0.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/taza-ae/dubai-completions-and-population"
+url: "https://github.com/taza-ae/dubai-completions-and-population"
+license: MIT
+keywords: ["Dubai", "data journalism", "Dubai project completions", "housing supply", "population growth", "DLD projects", "Dubai statistics"]

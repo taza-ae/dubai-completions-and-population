@@ -1,0 +1,97 @@
+{
+  "name": "dubai-completions-and-population",
+  "title": "How many project units did Dubai finish per 1,000 residents added?",
+  "description": "Dubai’s 2025 total of 31,911 units and villas in projects marked finished was 33% above 2024. Relative to the net population increase, that was 96 units per 1,000 added residents, the second-lowest ratio in 2019–2025. Declared project counts include some non-residential units. Completion differs from occupancy. Net resident growth includes people in collective accommodation and can reflect statistical revisions. This ratio cannot measure a housing shortage.",
+  "homepage": "https://github.com/taza-ae/dubai-completions-and-population",
+  "version": "1.0.0",
+  "contributors": [
+    {
+      "title": "Taza",
+      "role": "author",
+      "path": "https://taza.ae/"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "Dubai-Open-Data-Licence",
+      "title": "Dubai Open Data Licence",
+      "path": "https://github.com/taza-ae/dubai-completions-and-population/blob/main/NOTICE.md"
+    }
+  ],
+  "resources": [
+    {
+      "name": "data",
+      "path": "data.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Full calendar year of completion"
+          },
+          {
+            "name": "population_start",
+            "type": "integer",
+            "description": "Resident estimate at end of previous year"
+          },
+          {
+            "name": "population_end",
+            "type": "integer",
+            "description": "Resident estimate at end of this year"
+          },
+          {
+            "name": "net_change",
+            "type": "integer",
+            "description": "Difference between year-end resident estimates"
+          },
+          {
+            "name": "growth_pct",
+            "type": "number",
+            "description": "Net change as % of starting population"
+          },
+          {
+            "name": "finished_projects",
+            "type": "integer",
+            "description": "DLD projects marked finished and completed in the year"
+          },
+          {
+            "name": "project_units",
+            "type": "integer",
+            "description": "Declared units plus villas in those projects, including some non-residential units"
+          },
+          {
+            "name": "units_per_project",
+            "type": "number",
+            "description": "Mean declared units plus villas per finished project"
+          },
+          {
+            "name": "units_per_1000_added",
+            "type": "number",
+            "description": "Declared project units per 1,000 net residents added"
+          },
+          {
+            "name": "units_per_1000_start",
+            "type": "number",
+            "description": "Declared project units per 1,000 starting residents"
+          }
+        ]
+      }
+    },
+    {
+      "name": "omissions",
+      "path": "omissions.csv",
+      "format": "csv"
+    },
+    {
+      "name": "residents",
+      "path": "residents.csv",
+      "format": "csv"
+    },
+    {
+      "name": "windows",
+      "path": "windows.csv",
+      "format": "csv"
+    }
+  ]
+}

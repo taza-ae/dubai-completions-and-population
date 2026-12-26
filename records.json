@@ -1,0 +1,86 @@
+[
+  {
+    "year": 2019,
+    "population_start": 3192275,
+    "population_end": 3355900,
+    "net_change": 163625,
+    "growth_pct": 5.12565,
+    "finished_projects": 90,
+    "project_units": 25214,
+    "units_per_project": 280.15556,
+    "units_per_1000_added": 154.09626,
+    "units_per_1000_start": 7.89844
+  },
+  {
+    "year": 2020,
+    "population_start": 3355900,
+    "population_end": 3411200,
+    "net_change": 55300,
+    "growth_pct": 1.64784,
+    "finished_projects": 90,
+    "project_units": 26282,
+    "units_per_project": 292.02222,
+    "units_per_1000_added": 475.26221,
+    "units_per_1000_start": 7.83158
+  },
+  {
+    "year": 2021,
+    "population_start": 3411200,
+    "population_end": 3478300,
+    "net_change": 67100,
+    "growth_pct": 1.96705,
+    "finished_projects": 84,
+    "project_units": 24652,
+    "units_per_project": 293.47619,
+    "units_per_1000_added": 367.39195,
+    "units_per_1000_start": 7.22678
+  },
+  {
+    "year": 2022,
+    "population_start": 3478300,
+    "population_end": 3718000,
+    "net_change": 239700,
+    "growth_pct": 6.8913,
+    "finished_projects": 137,
+    "project_units": 38804,
+    "units_per_project": 283.24088,
+    "units_per_1000_added": 161.88569,
+    "units_per_1000_start": 11.15602
+  },
+  {
+    "year": 2023,
+    "population_start": 3718000,
+    "population_end": 3974300,
+    "net_change": 256300,
+    "growth_pct": 6.89349,
+    "finished_projects": 131,
+    "project_units": 35128,
+    "units_per_project": 268.15267,
+    "units_per_1000_added": 137.05813,
+    "units_per_1000_start": 9.44809
+  },
+  {
+    "year": 2024,
+    "population_start": 3974300,
+    "population_end": 4248200,
+    "net_change": 273900,
+    "growth_pct": 6.89178,
+    "finished_projects": 121,
+    "project_units": 23984,
+    "units_per_project": 198.21488,
+    "units_per_1000_added": 87.5648,
+    "units_per_1000_start": 6.03477
+  },
+  {
+    "year": 2025,
+    "population_start": 4248200,
+    "population_end": 4580300,
+    "net_change": 332100,
+    "growth_pct": 7.81743,
+    "finished_projects": 138,
+    "project_units": 31911,
+    "units_per_project": 231.23913,
+    "units_per_1000_added": 96.08853,
+    "units_per_1000_start": 7.51165
+  }
+]

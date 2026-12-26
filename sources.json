@@ -1,0 +1,12 @@
+[
+  {
+    "file": "inputs/population_totals.csv",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-growth/a787a7577190d5992d23c6c0da9fa388665e13a1/data/population_totals.csv",
+    "sha256": "cb2de211fe8b8922521ba8f91d4661eeff0d04f7c0a5c6768fa6b333776045e2"
+  },
+  {
+    "file": "inputs/finished_by_year.csv",
+    "url": "https://raw.githubusercontent.com/taza-ae/dubai-homes-pipeline/73bcf48f99eb05d108c9ba8d250c1558f6381dbf/data/finished_by_year.csv",
+    "sha256": "d8d0bbd2f0d79d859e8ebf3a1692f0a3b3018b1e55011e2482892396d69308a9"
+  }
+]

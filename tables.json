@@ -1,0 +1,60 @@
+[
+  {
+    "name": "data",
+    "path": "data.csv",
+    "rows": 7,
+    "fields": [
+      "year",
+      "population_start",
+      "population_end",
+      "net_change",
+      "growth_pct",
+      "finished_projects",
+      "project_units",
+      "units_per_project",
+      "units_per_1000_added",
+      "units_per_1000_start"
+    ]
+  },
+  {
+    "name": "omissions",
+    "path": "omissions.csv",
+    "rows": 8,
+    "fields": [
+      "omitted_years",
+      "project_units",
+      "net_change",
+      "units_per_1000_added",
+      "units_per_1000_start_years",
+      "mean_annual_ratio"
+    ]
+  },
+  {
+    "name": "residents",
+    "path": "residents.csv",
+    "rows": 2,
+    "fields": [
+      "first_year",
+      "last_year",
+      "population_scope",
+      "net_change",
+      "project_units",
+      "units_per_1000_added"
+    ]
+  },
+  {
+    "name": "windows",
+    "path": "windows.csv",
+    "rows": 28,
+    "fields": [
+      "first_year",
+      "last_year",
+      "length",
+      "project_units",
+      "net_change",
+      "units_per_1000_added",
+      "units_per_1000_start_years",
+      "mean_annual_ratio"
+    ]
+  }
+]

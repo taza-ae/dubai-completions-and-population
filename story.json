@@ -1,0 +1,75 @@
+{
+  "id": "dubai-completions-and-population",
+  "title": "How many project units did Dubai finish per 1,000 residents added?",
+  "edition": "1.0.0",
+  "coverage": "2019–2025 · DLD register as of 1 December 2026",
+  "author": "Taza",
+  "author_url": "https://taza.ae/",
+  "source_url": "https://github.com/taza-ae/dubai-completions-and-population",
+  "credit": "Taza (https://taza.ae/), “How many project units did Dubai finish per 1,000 residents added?” v1.0.0. Data from Dubai Land Department · Dubai Statistics Center and Dubai Data and Statistics Establishment. https://github.com/taza-ae/dubai-completions-and-population/releases/tag/v1.0.0",
+  "provider": "Dubai Land Department · Dubai Statistics Center and Dubai Data and Statistics Establishment",
+  "license": "Dubai Open Data Licence",
+  "terms": "https://github.com/taza-ae/dubai-completions-and-population/blob/main/NOTICE.md",
+  "summary": "Dubai’s 2025 total of 31,911 units and villas in projects marked finished was 33% above 2024. Relative to the net population increase, that was 96 units per 1,000 added residents, the second-lowest ratio in 2019–2025.",
+  "context": "Across 2023–2025 the register recorded 91,023 units in finished projects and the resident estimate rose by 862,300. That gives 106 units per 1,000 additional residents, down from 266 in 2019–2021.",
+  "limitations": "Declared project counts include some non-residential units. Completion differs from occupancy. Net resident growth includes people in collective accommodation and can reflect statistical revisions. This ratio cannot measure a housing shortage.",
+  "method": "Add declared units and villas in DLD projects marked finished in the calendar year. Divide by the change between consecutive year-end resident estimates and multiply by 1,000. Pool both counts before computing longer-period ratios.",
+  "summary_ar": "بلغ عدد الوحدات والفلل المسجّلة في المشاريع المكتملة في دبي عام ٢٠٢٥ نحو ٩٦ لكل ألف نسمة من صافي الزيادة السكانية، وتشمل الأرقام بعض الوحدات غير السكنية.",
+  "rows": 7,
+  "csv": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-completions-and-population/data.csv",
+  "json": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-completions-and-population/records.json",
+  "schema": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-completions-and-population/datapackage.json",
+  "chart": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-completions-and-population/chart.png",
+  "svg": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-completions-and-population/chart.svg",
+  "embed": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-completions-and-population/embed.html",
+  "html": "<iframe title=\"How many project units did Dubai finish per 1,000 residents added?\" src=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-completions-and-population/embed.html\" width=\"100%\" height=\"720\" loading=\"lazy\" style=\"border:0\"></iframe>",
+  "inputs": "https://github.com/taza-ae/dubai-completions-and-population/blob/main/METHOD.md",
+  "headline": "Dubai’s 2025 total of 31,911 units and villas in projects marked finished was 33% above 2024. Relative to the net population increase, that was 96 units per 1,000 added residents, the second-lowest ratio in 2019–2025.",
+  "doi": null,
+  "interactive": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-completions-and-population/explore.html",
+  "notebook": "https://github.com/taza-ae/dubai-completions-and-population/blob/main/study.ipynb",
+  "supplementary_tables": [
+    {
+      "name": "omissions",
+      "path": "omissions.csv",
+      "rows": 8,
+      "fields": [
+        "omitted_years",
+        "project_units",
+        "net_change",
+        "units_per_1000_added",
+        "units_per_1000_start_years",
+        "mean_annual_ratio"
+      ]
+    },
+    {
+      "name": "residents",
+      "path": "residents.csv",
+      "rows": 2,
+      "fields": [
+        "first_year",
+        "last_year",
+        "population_scope",
+        "net_change",
+        "project_units",
+        "units_per_1000_added"
+      ]
+    },
+    {
+      "name": "windows",
+      "path": "windows.csv",
+      "rows": 28,
+      "fields": [
+        "first_year",
+        "last_year",
+        "length",
+        "project_units",
+        "net_change",
+        "units_per_1000_added",
+        "units_per_1000_start_years",
+        "mean_annual_ratio"
+      ]
+    }
+  ],
+  "huggingface": "https://huggingface.co/datasets/taza-ae/dubai-completions-and-population"
+}

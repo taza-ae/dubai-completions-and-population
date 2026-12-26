@@ -1,0 +1,32 @@
+{
+  "title": "How many project units did Dubai finish per 1,000 residents added?",
+  "description": "<p><strong>Dubai’s 2025 total of 31,911 units and villas in projects marked finished was 33% above 2024. Relative to the net population increase, that was 96 units per 1,000 added residents, the second-lowest ratio in 2019–2025.</strong></p><p>Across 2023–2025 the register recorded 91,023 units in finished projects and the resident estimate rose by 862,300. That gives 106 units per 1,000 additional residents, down from 266 in 2019–2021.</p><p>2019–2025 · DLD register as of 1 December 2026. Add declared units and villas in DLD projects marked finished in the calendar year. Divide by the change between consecutive year-end resident estimates and multiply by 1,000. Pool both counts before computing longer-period ratios.</p><p>Declared project counts include some non-residential units. Completion differs from occupancy. Net resident growth includes people in collective accommodation and can reflect statistical revisions. This ratio cannot measure a housing shortage.</p><p>7 rows, 3 supporting tables, CSV, JSON, Parquet, editable vector charts and a Python notebook. Run build.py --check to test the calculations.</p><p><a href=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-completions-and-population/explore.html\">Explore the results</a> · <a href=\"https://huggingface.co/datasets/taza-ae/dubai-completions-and-population\">Browse the tables</a> · <a href=\"https://github.com/taza-ae/dubai-completions-and-population\">Research and sources</a></p><p>بلغ عدد الوحدات والفلل المسجّلة في المشاريع المكتملة في دبي عام ٢٠٢٥ نحو ٩٦ لكل ألف نسمة من صافي الزيادة السكانية، وتشمل الأرقام بعض الوحدات غير السكنية.</p><p>By <a href=\"https://taza.ae/\">Taza</a>. Source data from Dubai Land Department · Dubai Statistics Center and Dubai Data and Statistics Establishment. MIT for code, Dubai Open Data Licence for derived tables. See <a href=\"https://github.com/taza-ae/dubai-completions-and-population/blob/main/NOTICE.md\">reuse terms</a>.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "keywords": [
+    "Dubai",
+    "data journalism",
+    "Dubai project completions",
+    "housing supply",
+    "population growth",
+    "DLD projects",
+    "Dubai statistics"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-completions-and-population",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-completions-and-population/explore.html",
+      "relation": "isSupplementedBy"
+    }
+  ]
+}

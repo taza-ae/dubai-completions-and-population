@@ -1,0 +1,60 @@
+[
+  [
+    "a",
+    "First year",
+    [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "2023"
+  ],
+  [
+    "b",
+    "Second year",
+    [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "2025"
+  ],
+  [
+    "mode",
+    "Years included",
+    [
+      [
+        "span",
+        "Both endpoints and all years between"
+      ],
+      [
+        "ends",
+        "Only the selected endpoints"
+      ]
+    ],
+    "span"
+  ],
+  [
+    "den",
+    "Measure per 1,000",
+    [
+      [
+        "net_change",
+        "Net residents added"
+      ],
+      [
+        "population_start",
+        "Residents at start of each year"
+      ]
+    ],
+    "net_change"
+  ]
+]

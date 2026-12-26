@@ -1,0 +1,24 @@
+# How many project units did Dubai finish per 1,000 residents added?
+
+> Dubai’s 2025 total of 31,911 units and villas in projects marked finished was 33% above 2024. Relative to the net population increase, that was 96 units per 1,000 added residents, the second-lowest ratio in 2019–2025.
+
+2019–2025 · DLD register as of 1 December 2026
+
+Across 2023–2025 the register recorded 91,023 units in finished projects and the resident estimate rose by 862,300. That gives 106 units per 1,000 additional residents, down from 266 in 2019–2021.
+
+Add declared units and villas in DLD projects marked finished in the calendar year. Divide by the change between consecutive year-end resident estimates and multiply by 1,000. Pool both counts before computing longer-period ratios.
+
+Declared project counts include some non-residential units. Completion differs from occupancy. Net resident growth includes people in collective accommodation and can reflect statistical revisions. This ratio cannot measure a housing shortage.
+
+بلغ عدد الوحدات والفلل المسجّلة في المشاريع المكتملة في دبي عام ٢٠٢٥ نحو ٩٦ لكل ألف نسمة من صافي الزيادة السكانية، وتشمل الأرقام بعض الوحدات غير السكنية.
+
+## Citation
+Taza (https://taza.ae/), “How many project units did Dubai finish per 1,000 residents added?” v1.0.0. Data from Dubai Land Department · Dubai Statistics Center and Dubai Data and Statistics Establishment. https://github.com/taza-ae/dubai-completions-and-population/releases/tag/v1.0.0
+- [Full study](https://github.com/taza-ae/dubai-completions-and-population)
+- [Method](https://github.com/taza-ae/dubai-completions-and-population/blob/main/METHOD.md)
+- [Article and data rights](https://github.com/taza-ae/dubai-completions-and-population/blob/main/NOTICE.md)
+- [Interactive](https://taza-ae-dubai-data-desk.static.hf.space/dubai-completions-and-population/explore.html)
+- [CSV](https://taza-ae-dubai-data-desk.static.hf.space/dubai-completions-and-population/data.csv)
+- [JSON](https://taza-ae-dubai-data-desk.static.hf.space/dubai-completions-and-population/records.json)
+- [Schema](https://taza-ae-dubai-data-desk.static.hf.space/dubai-completions-and-population/datapackage.json)
+- [All tables](https://huggingface.co/datasets/taza-ae/dubai-completions-and-population)
