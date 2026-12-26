@@ -2,7 +2,7 @@
 
 # How many project units did Dubai finish per 1,000 residents added?
 
-**2019–2025 · DLD register as of 1 December 2026** · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669643.svg)](https://doi.org/10.5281/zenodo.25669643) &nbsp; **2019–2025 · DLD register as of 1 December 2026** · [Taza Research](https://taza.ae/open-data/)
 
 **[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-completions-and-population/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-completions-and-population) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
@@ -124,7 +124,7 @@ Run `python3 build.py --check` from the extracted folder. [METHOD.md](METHOD.md)
 <iframe title="How many project units did Dubai finish per 1,000 residents added?" src="https://taza-ae-dubai-data-desk.static.hf.space/dubai-completions-and-population/embed.html" width="100%" height="720" loading="lazy" style="border:0"></iframe>
 ```
 
-> Taza (https://taza.ae/), “How many project units did Dubai finish per 1,000 residents added?” v1.0.0. Data from Dubai Land Department · Dubai Statistics Center and Dubai Data and Statistics Establishment. https://github.com/taza-ae/dubai-completions-and-population/releases/tag/v1.0.0
+> Taza (https://taza.ae/), “How many project units did Dubai finish per 1,000 residents added?” v1.0.0. Data from Dubai Land Department · Dubai Statistics Center and Dubai Data and Statistics Establishment. https://doi.org/10.5281/zenodo.25669643
 
 [Data and artwork terms](NOTICE.md) · [Software licence](LICENSE) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
 

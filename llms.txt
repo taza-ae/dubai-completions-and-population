@@ -13,7 +13,7 @@ Declared project counts include some non-residential units. Completion differs f
 بلغ عدد الوحدات والفلل المسجّلة في المشاريع المكتملة في دبي عام ٢٠٢٥ نحو ٩٦ لكل ألف نسمة من صافي الزيادة السكانية، وتشمل الأرقام بعض الوحدات غير السكنية.
 
 ## Citation
-Taza (https://taza.ae/), “How many project units did Dubai finish per 1,000 residents added?” v1.0.0. Data from Dubai Land Department · Dubai Statistics Center and Dubai Data and Statistics Establishment. https://github.com/taza-ae/dubai-completions-and-population/releases/tag/v1.0.0
+Taza (https://taza.ae/), “How many project units did Dubai finish per 1,000 residents added?” v1.0.0. Data from Dubai Land Department · Dubai Statistics Center and Dubai Data and Statistics Establishment. https://doi.org/10.5281/zenodo.25669643
 - [Full study](https://github.com/taza-ae/dubai-completions-and-population)
 - [Method](https://github.com/taza-ae/dubai-completions-and-population/blob/main/METHOD.md)
 - [Article and data rights](https://github.com/taza-ae/dubai-completions-and-population/blob/main/NOTICE.md)
