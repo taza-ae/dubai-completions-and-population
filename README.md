@@ -1,8 +1,8 @@
-<p align="center"><a href="https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-completions-and-population&utm_content=cover"><img src="cover.jpg" alt="Dubai’s 2025 total of 31,911 units and villas in projects marked finished was 33% above 2024. Relative to the net population increase, that was 96 units per 1,000 added residents, the second-lowest ratio in 2019–2025." width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/research/studies/dubai-completions-and-population/?utm_source=github&utm_medium=referral&utm_campaign=dubai-completions-and-population&utm_content=cover"><img src="cover.jpg" alt="Dubai’s 2025 total of 31,911 units and villas in projects marked finished was 33% above 2024. Relative to the net population increase, that was 96 units per 1,000 added residents, the second-lowest ratio in 2019–2025." width="100%"></a></p>
 
 # How many project units did Dubai finish per 1,000 residents added?
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669643.svg)](https://doi.org/10.5281/zenodo.25669643) &nbsp; **2019–2025 · DLD register as of 1 December 2026** · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669643.svg)](https://doi.org/10.5281/zenodo.25669643) &nbsp; **2019–2025 · DLD register as of 1 December 2026** · [Read the study on Taza](https://taza.ae/research/studies/dubai-completions-and-population/) · [Research library](https://taza.ae/research/studies/)
 
 **[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-completions-and-population/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-completions-and-population) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
