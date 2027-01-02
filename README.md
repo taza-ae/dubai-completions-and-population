@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669643.svg)](https://doi.org/10.5281/zenodo.25669643) &nbsp; **2019–2025 · DLD register as of 1 December 2026** · [Read the study on Taza](https://taza.ae/research/studies/dubai-completions-and-population/) · [Research library](https://taza.ae/research/studies/)
 
-**[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-completions-and-population/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-completions-and-population) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
+**[Try the interactive comparison](https://taza.ae/research/desk/dubai-completions-and-population/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-completions-and-population) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
 **Dubai recorded a third more units in finished projects in 2025 than in 2024. Yet the 2025 total still amounted to just 96 units for every 1,000 people added to the emirate’s resident estimate. Only 2024 had a lower ratio in the seven years we could compare.**
 
@@ -121,10 +121,11 @@ Run `python3 build.py --check` from the extracted folder. [METHOD.md](METHOD.md)
 [Download the story metadata](story.json) for the key result, scope, limitations and attribution. Use the following HTML to publish a chart with a credit and a link to the interactive version.
 
 ```html
-<iframe title="How many project units did Dubai finish per 1,000 residents added?" src="https://taza-ae-dubai-data-desk.static.hf.space/dubai-completions-and-population/embed.html" width="100%" height="720" loading="lazy" style="border:0"></iframe>
+<iframe title="How many project units did Dubai finish per 1,000 residents added?" src="https://taza.ae/research/desk/dubai-completions-and-population/embed.html" width="100%" height="720" loading="lazy" referrerpolicy="no-referrer" style="border:0"></iframe>
+<p>Source · <a href="https://taza.ae/research/studies/dubai-completions-and-population/">Taza Research (taza.ae)</a> · How many project units did Dubai finish per 1,000 residents added?<br>Data from Dubai Land Department · Dubai Statistics Center and Dubai Data and Statistics Establishment.</p>
 ```
 
-> Taza (https://taza.ae/), “How many project units did Dubai finish per 1,000 residents added?” v1.0.0. Data from Dubai Land Department · Dubai Statistics Center and Dubai Data and Statistics Establishment. https://doi.org/10.5281/zenodo.25669643
+> [Taza Research (taza.ae)](https://taza.ae/research/studies/dubai-completions-and-population/), “How many project units did Dubai finish per 1,000 residents added?” v1.0.0. Data from Dubai Land Department · Dubai Statistics Center and Dubai Data and Statistics Establishment. https://doi.org/10.5281/zenodo.25669643
 
 [Data and artwork terms](NOTICE.md) · [Software licence](LICENSE) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
 
